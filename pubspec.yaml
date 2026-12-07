@@ -1,0 +1,32 @@
+name: hanouti
+description: "Hanouti - gestion de stock pour petits commerces (projet Flutter, ESC 3eB groupe 6)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  # Flutter 3.47 ou plus récent (Dart 3.10+) : Material est un package séparé.
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Bibliothèque Material Design (séparée du framework depuis Flutter 3.47).
+  material_ui: ^1.0.0
+  # Ouvrir le téléphone, les SMS, WhatsApp, l'e-mail et Google Maps.
+  url_launcher: ^6.3.1
+  # Feuille de partage du système (rapport de stock, bon de commande).
+  share_plus: ">=11.0.0 <14.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Ressources locales affichées avec Image.asset.
+  assets:
+    - assets/images/
+    - assets/images/products/

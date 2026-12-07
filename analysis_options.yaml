@@ -1,0 +1,2 @@
+# Règles d'analyse du code (commande : flutter analyze).
+include: package:flutter_lints/flutter.yaml
