@@ -1,2 +1,7 @@
 # Règles d'analyse du code (commande : flutter analyze).
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - web/**
 include: package:flutter_lints/flutter.yaml
